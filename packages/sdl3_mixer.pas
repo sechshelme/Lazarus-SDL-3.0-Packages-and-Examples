@@ -33,7 +33,7 @@ type
 const
   SDL_MIXER_MAJOR_VERSION = 3;
   SDL_MIXER_MINOR_VERSION = 2;
-  SDL_MIXER_MICRO_VERSION = 4;
+  SDL_MIXER_MICRO_VERSION = 6;
 
 function SDL_MIXER_VERSION: longint;
 function SDL_MIXER_VERSION_ATLEAST(X, Y, Z: longint): boolean;

@@ -7,7 +7,6 @@ if [ -z "$1" ]; then
 fi
 
 VERSION="$1"
-
 gh release create ${VERSION} --title "Lazarus SDL${VERSION}" --notes "release SDL-${VERSION}"
 
 
